@@ -1,0 +1,3 @@
+numpy
+opencv-python
+# cette version du projet utilise les versions 2.3.5 de numpy et  4.13.0.92 de opencv-python, mais devrait fonctionner pour des versions legèrement plus ancienne.
